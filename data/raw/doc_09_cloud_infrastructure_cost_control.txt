@@ -1,0 +1,7 @@
+Title: AWS Cloud Cost Optimization and Tagging Standards
+Department: Cloud Architecture
+Effective Date: January 8, 2025
+
+All AWS resources provisioned via Terraform must include mandatory resource tags: `Environment` (prod, staging, dev), `Owner` (team email), `CostCenter`, and `Service`. Untagged resources are automatically flagged and scheduled for termination after 72 hours.
+
+Non-production compute environments (Staging and Dev EKS clusters, RDS instances) must be configured to auto-stop on weekdays at 8:00 PM IST and auto-resume at 8:00 AM IST.

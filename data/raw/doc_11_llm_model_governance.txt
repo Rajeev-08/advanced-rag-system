@@ -1,0 +1,7 @@
+Title: LLM Evaluation and Production Deployment Governance
+Department: AI Safety & Governance
+Effective Date: February 12, 2025
+
+Before deploying any Large Language Model or autonomous agent into customer-facing production workflows, models must be evaluated against our internal Safety & Groundedness benchmark. The acceptable threshold for factual accuracy and groundedness is 95%.
+
+Model calls handling PII must pass through an internal anonymization proxy (Presidio) to strip email addresses, phone numbers, and IP addresses before reaching public LLM endpoints. All LLM calls must configure a hard timeout of 15 seconds and implement exponential backoff retries.

@@ -1,0 +1,7 @@
+Title: Employee Hardware and Software Asset Provisioning
+Department: Internal IT Services
+Effective Date: October 1, 2024
+
+Standard hardware allocation for engineering roles consists of an Apple MacBook Pro 14-inch (M3 Pro, 18GB RAM, 512GB SSD) or a Dell XPS 15 equivalent. Non-engineering roles are assigned an Apple MacBook Air 13-inch (M2, 16GB RAM) or Lenovo ThinkPad T14.
+
+Hardware refresh cycles occur every 36 months. Lost or stolen devices must be reported to the IT Security Helpdesk within 2 hours so that MDM-based remote wipes can be executed via Jamf.

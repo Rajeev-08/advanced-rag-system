@@ -1,0 +1,10 @@
+Title: API Rate Limiting and Quota Specifications
+Department: Platform Engineering
+Effective Date: December 5, 2024
+
+DotKonnekt public APIs enforce dynamic rate limits based on client subscription tiers:
+- Starter Tier: 100 requests per minute (RPM), burst capacity up to 150 RPM.
+- Professional Tier: 500 RPM, burst capacity up to 750 RPM.
+- Enterprise Tier: 2,500 RPM, burst capacity up to 3,500 RPM with dedicated Redis-backed token buckets.
+
+Requests exceeding thresholds receive an HTTP 429 Too Many Requests response with standard headers `X-RateLimit-Limit`, `X-RateLimit-Remaining`, and `Retry-After` (in seconds).

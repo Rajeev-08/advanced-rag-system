@@ -1,0 +1,154 @@
+Advanced RAG System - Sample Transcript
+=======================================
+
+Scenario:
+This transcript demonstrates:
+- grounded question answering
+- query rewriting
+- multi-turn conversational state
+- citation-based responses
+- abstention when evidence is missing
+
+
+USER
+What are the rate limits for the Starter and Professional tiers?
+
+
+QUERY TRANSFORMATION
+
+Original:
+What are the rate limits for the Starter and Professional tiers?
+
+Rewritten:
+What are the API rate limits for the Starter and Professional tiers?
+
+Sub-queries:
+1. What are the API rate limits for the Starter tier?
+2. What are the API rate limits for the Professional tier?
+
+
+RETRIEVAL
+
+Top evidence:
+doc_05_api_rate_limiting_standards.txt
+
+Top reranker score:
+7.218
+
+Context sufficient:
+True
+
+Corrective attempts:
+0
+
+
+ASSISTANT
+The API rate limits are:
+
+- Starter Tier: 100 requests per minute (RPM), with burst capacity up to 150 RPM.
+- Professional Tier: 500 RPM, with burst capacity up to 750 RPM.
+
+[1]
+
+Sources:
+doc_05_api_rate_limiting_standards.txt
+
+
+------------------------------------------------------------
+
+
+USER
+What happens if those limits are exceeded?
+
+
+QUERY TRANSFORMATION
+
+Original:
+What happens if those limits are exceeded?
+
+Rewritten:
+What happens if the API rate limits for the Starter and Professional tiers are exceeded?
+
+Sub-queries:
+None
+
+
+RETRIEVAL
+
+Top evidence:
+doc_05_api_rate_limiting_standards.txt
+
+Top reranker score:
+3.701
+
+Context sufficient:
+True
+
+Corrective attempts:
+0
+
+
+ASSISTANT
+If a client exceeds the tier-specific thresholds, the API returns an HTTP 429 Too Many Requests response.
+
+The response includes:
+- X-RateLimit-Limit
+- X-RateLimit-Remaining
+- Retry-After
+
+The Retry-After value indicates how many seconds the client should wait before retrying.
+
+[1]
+
+Sources:
+doc_05_api_rate_limiting_standards.txt
+
+
+------------------------------------------------------------
+
+
+USER
+What is DotKonnekt's employee stock option policy?
+
+
+QUERY TRANSFORMATION
+
+Original:
+What is DotKonnekt's employee stock option policy?
+
+Rewritten:
+What is DotKonnekt's employee stock option policy?
+
+
+RETRIEVAL
+
+Top candidates:
+1. doc_01_remote_work_policy.txt
+2. doc_12_continuous_learning_stipend.txt
+3. doc_05_api_rate_limiting_standards.txt
+
+Top reranker scores:
+1.810
+1.086
+-3.548
+
+Context sufficient:
+False
+
+Reason:
+The retrieved evidence was not sufficiently relevant or well-separated to support a reliable answer.
+
+
+ASSISTANT
+I don't have enough evidence in the provided documents to answer that reliably.
+
+Sources:
+None
+
+Abstained:
+True
+
+
+============================================================
+End of transcript
+============================================================

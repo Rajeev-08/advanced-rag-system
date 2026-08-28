@@ -1,0 +1,10 @@
+google-genai
+chromadb
+rank-bm25
+sentence-transformers
+streamlit
+python-dotenv
+pydantic
+numpy
+pytest
+groq

@@ -1,0 +1,11 @@
+Title: Production Incident Response and Escalation Matrix
+Department: DevOps & SRE
+Effective Date: February 2, 2025
+
+Incidents are categorized into four severity levels:
+- SEV-1 (Critical): Total service outage or data breach affecting multiple customers. Response SLA: 15 minutes.
+- SEV-2 (Major): Core feature failure with high business impact and no workaround. Response SLA: 30 minutes.
+- SEV-3 (Minor): Partial functionality loss or degraded performance with a workaround. Response SLA: 2 hours.
+- SEV-4 (Low): Cosmetic bug or low-priority internal tooling failure. Response SLA: 24 hours.
+
+For SEV-1 incidents, the On-Call Engineer must open a dedicated PagerDuty bridge and notify the Incident Commander within 10 minutes. Post-mortem reports (RCA) are mandatory for all SEV-1 and SEV-2 incidents and must be completed within 48 hours.

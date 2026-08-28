@@ -1,0 +1,7 @@
+Title: Git Workflow and Pull Request Guidelines
+Department: Core Engineering
+Effective Date: November 10, 2024
+
+All engineering work must follow the trunk-based development or short-lived feature branch model. Feature branches must follow the naming convention `feature/<ticket-id>-short-description` or `fix/<ticket-id>-short-description`.
+
+Before requesting a code review, developers must ensure all automated unit and integration tests pass in CI/CD. Every Pull Request (PR) requires at least two approving reviews from peer engineers, one of which must be an L3+ engineer or Tech Lead. PRs touching production database schemas require explicit sign-off from the Data Architecture team.

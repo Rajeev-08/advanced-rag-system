@@ -1,0 +1,7 @@
+Title: DotKonnekt Semantic Search and RAG Pipeline Design
+Department: AI & ML Systems
+Effective Date: February 18, 2025
+
+The internal RAG architecture utilizes hybrid search combining dense vector embeddings (OpenAI text-embedding-3-small) and sparse BM25 keyword matching. Retrieval queries are fused using Reciprocal Rank Fusion (RRF) with a smoothing parameter k=60.
+
+Retrieved candidate chunks (top 20) are re-ranked using a cross-encoder model (bge-reranker-large) to select the top 5 chunks. If the relevance grade of the top chunks falls below 0.65, a query decomposition fallback is triggered to generate sub-queries before synthesizing the final response.

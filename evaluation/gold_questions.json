@@ -1,0 +1,50 @@
+[
+  {
+    "question": "What are the rate limits for the Starter and Professional tiers?",
+    "expected_source": "doc_05_api_rate_limiting_standards.txt",
+    "must_contain": [
+      "100",
+      "500"
+    ],
+    "should_abstain": false
+  },
+  {
+    "question": "What happens when clients exceed API rate limits?",
+    "expected_source": "doc_05_api_rate_limiting_standards.txt",
+    "must_contain": [
+      "429",
+      "Retry-After"
+    ],
+    "should_abstain": false
+  },
+  {
+    "question": "How many paid leave days do full-time employees receive?",
+    "expected_source": "doc_02_leave_and_pto_policy.txt",
+    "must_contain": [
+      "24"
+    ],
+    "should_abstain": false
+  },
+  {
+    "question": "How many days per week must full-time employees work from the office?",
+    "expected_source": "doc_01_remote_work_policy.txt",
+    "must_contain": [
+      "2"
+    ],
+    "should_abstain": false
+  },
+  {
+    "question": "How long are customer transaction records retained?",
+    "expected_source": "doc_06_data_retention_and_security.txt",
+    "must_contain": [
+      "7 years"
+    ],
+    "should_abstain": false
+  },
+  {
+    "question": "What is DotKonnekt's employee stock option policy?",
+    "expected_source": null,
+    "must_contain": [],
+    "should_abstain": true
+  }
+]

@@ -1,0 +1,7 @@
+Title: Data Retention, Privacy, and Security Standard
+Department: Information Security & Compliance
+Effective Date: January 20, 2025
+
+In accordance with SOC2 Type II and GDPR standards, all customer personally identifiable information (PII) must be encrypted both in transit (TLS 1.3) and at rest (AES-256).
+
+Raw application log data stored in Amazon S3 must be transitioned to Glacier Flexible Retrieval after 90 days and permanently deleted after 365 days. Customer transaction records must be retained for 7 years to comply with statutory financial audits. Database credentials must rotate every 90 days via AWS Secrets Manager.

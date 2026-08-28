@@ -1,0 +1,257 @@
+{
+  "total_questions": 6,
+  "retrieval_source_accuracy": 1.0,
+  "answer_keyword_accuracy": 1.0,
+  "abstention_accuracy": 1.0,
+  "results": [
+    {
+      "question": "What are the rate limits for the Starter and Professional tiers?",
+      "expected_source": "doc_05_api_rate_limiting_standards.txt",
+      "retrieved_sources": [
+        "doc_05_api_rate_limiting_standards.txt",
+        "doc_12_continuous_learning_stipend.txt",
+        "doc_01_remote_work_policy.txt",
+        "doc_10_employee_expense_reimbursement.txt",
+        "doc_11_llm_model_governance.txt"
+      ],
+      "top_retrieved_sources": [
+        "doc_05_api_rate_limiting_standards.txt",
+        "doc_12_continuous_learning_stipend.txt",
+        "doc_01_remote_work_policy.txt"
+      ],
+      "top_rerank_scores": [
+        7.218,
+        -10.303,
+        -11.097
+      ],
+      "cited_sources": [
+        "doc_05_api_rate_limiting_standards.txt"
+      ],
+      "expected_keywords": [
+        "100",
+        "500"
+      ],
+      "answer": "The API rate limits are:\n\n- **Starter Tier:** 100 requests per minute (RPM) with a burst capacity of up to 150 RPM.  \n- **Professional Tier:** 500 RPM with a burst capacity of up to 750 RPM.  \n\n[1]",
+      "abstained": false,
+      "expected_abstention": false,
+      "retrieval_correct": true,
+      "answer_correct": true,
+      "abstention_correct": true,
+      "rewritten_query": "What are the API rate limits for the Starter and Professional tiers?",
+      "sub_queries": [
+        "What are the API rate limits for the Starter tier?",
+        "What are the API rate limits for the Professional tier?"
+      ],
+      "corrective_attempts": 0,
+      "corrective_queries": [],
+      "context_grade": {
+        "sufficient": true,
+        "reason": "Top retrieved evidence has a strong reranker score of 7.22."
+      }
+    },
+    {
+      "question": "What happens when clients exceed API rate limits?",
+      "expected_source": "doc_05_api_rate_limiting_standards.txt",
+      "retrieved_sources": [
+        "doc_05_api_rate_limiting_standards.txt",
+        "doc_10_employee_expense_reimbursement.txt",
+        "doc_04_production_incident_management.txt",
+        "doc_11_llm_model_governance.txt",
+        "doc_12_continuous_learning_stipend.txt"
+      ],
+      "top_retrieved_sources": [
+        "doc_05_api_rate_limiting_standards.txt",
+        "doc_10_employee_expense_reimbursement.txt",
+        "doc_04_production_incident_management.txt"
+      ],
+      "top_rerank_scores": [
+        1.417,
+        -10.007,
+        -10.733
+      ],
+      "cited_sources": [
+        "doc_05_api_rate_limiting_standards.txt"
+      ],
+      "expected_keywords": [
+        "429",
+        "Retry-After"
+      ],
+      "answer": "When a client exceeds the API rate limits, the request is rejected with an HTTP 429 Too Many Requests response. The response includes standard headers `X-RateLimit-Limit`, `X-RateLimit-Remaining`, and `Retry-After` (in seconds) to inform the client of the limit, remaining quota, and when to retry. [1]",
+      "abstained": false,
+      "expected_abstention": false,
+      "retrieval_correct": true,
+      "answer_correct": true,
+      "abstention_correct": true,
+      "rewritten_query": "What are the consequences for clients who exceed API rate limits?",
+      "sub_queries": [],
+      "corrective_attempts": 0,
+      "corrective_queries": [],
+      "context_grade": {
+        "sufficient": true,
+        "reason": "Top evidence has moderate relevance (1.42) but is clearly separated from the next candidate by a margin of 11.42."
+      }
+    },
+    {
+      "question": "How many paid leave days do full-time employees receive?",
+      "expected_source": "doc_02_leave_and_pto_policy.txt",
+      "retrieved_sources": [
+        "doc_02_leave_and_pto_policy.txt",
+        "doc_02_leave_and_pto_policy.txt",
+        "doc_01_remote_work_policy.txt",
+        "doc_01_remote_work_policy.txt",
+        "doc_12_continuous_learning_stipend.txt"
+      ],
+      "top_retrieved_sources": [
+        "doc_02_leave_and_pto_policy.txt",
+        "doc_02_leave_and_pto_policy.txt",
+        "doc_01_remote_work_policy.txt"
+      ],
+      "top_rerank_scores": [
+        8.283,
+        -0.83,
+        -2.466
+      ],
+      "cited_sources": [
+        "doc_02_leave_and_pto_policy.txt"
+      ],
+      "expected_keywords": [
+        "24"
+      ],
+      "answer": "Full‑time permanent employees receive **24 days of paid time‑off (PTO) per calendar year**[1].  In addition, they are entitled to **10 designated public holidays** and **5 days of sick/casual emergency leave**[1].",
+      "abstained": false,
+      "expected_abstention": false,
+      "retrieval_correct": true,
+      "answer_correct": true,
+      "abstention_correct": true,
+      "rewritten_query": "How many paid leave days do full-time employees receive?",
+      "sub_queries": [],
+      "corrective_attempts": 0,
+      "corrective_queries": [],
+      "context_grade": {
+        "sufficient": true,
+        "reason": "Top retrieved evidence has a strong reranker score of 8.28."
+      }
+    },
+    {
+      "question": "How many days per week must full-time employees work from the office?",
+      "expected_source": "doc_01_remote_work_policy.txt",
+      "retrieved_sources": [
+        "doc_01_remote_work_policy.txt",
+        "doc_02_leave_and_pto_policy.txt",
+        "doc_01_remote_work_policy.txt",
+        "doc_02_leave_and_pto_policy.txt",
+        "doc_10_employee_expense_reimbursement.txt"
+      ],
+      "top_retrieved_sources": [
+        "doc_01_remote_work_policy.txt",
+        "doc_02_leave_and_pto_policy.txt",
+        "doc_01_remote_work_policy.txt"
+      ],
+      "top_rerank_scores": [
+        7.77,
+        1.645,
+        -0.151
+      ],
+      "cited_sources": [
+        "doc_01_remote_work_policy.txt"
+      ],
+      "expected_keywords": [
+        "2"
+      ],
+      "answer": "Full‑time employees must work from the office for at least **2 days per week**. [1]",
+      "abstained": false,
+      "expected_abstention": false,
+      "retrieval_correct": true,
+      "answer_correct": true,
+      "abstention_correct": true,
+      "rewritten_query": "What is the required number of days per week that full-time employees must work from the office?",
+      "sub_queries": [],
+      "corrective_attempts": 0,
+      "corrective_queries": [],
+      "context_grade": {
+        "sufficient": true,
+        "reason": "Top retrieved evidence has a strong reranker score of 7.77."
+      }
+    },
+    {
+      "question": "How long are customer transaction records retained?",
+      "expected_source": "doc_06_data_retention_and_security.txt",
+      "retrieved_sources": [
+        "doc_06_data_retention_and_security.txt",
+        "doc_10_employee_expense_reimbursement.txt",
+        "doc_01_remote_work_policy.txt",
+        "doc_11_llm_model_governance.txt",
+        "doc_02_leave_and_pto_policy.txt"
+      ],
+      "top_retrieved_sources": [
+        "doc_06_data_retention_and_security.txt",
+        "doc_10_employee_expense_reimbursement.txt",
+        "doc_01_remote_work_policy.txt"
+      ],
+      "top_rerank_scores": [
+        5.315,
+        -10.601,
+        -10.745
+      ],
+      "cited_sources": [
+        "doc_06_data_retention_and_security.txt"
+      ],
+      "expected_keywords": [
+        "7 years"
+      ],
+      "answer": "Customer transaction records are retained for **7 years** to comply with statutory financial audits. [1]",
+      "abstained": false,
+      "expected_abstention": false,
+      "retrieval_correct": true,
+      "answer_correct": true,
+      "abstention_correct": true,
+      "rewritten_query": "What is the retention period for customer transaction records?",
+      "sub_queries": [],
+      "corrective_attempts": 0,
+      "corrective_queries": [],
+      "context_grade": {
+        "sufficient": true,
+        "reason": "Top retrieved evidence has a strong reranker score of 5.32."
+      }
+    },
+    {
+      "question": "What is DotKonnekt's employee stock option policy?",
+      "expected_source": null,
+      "retrieved_sources": [
+        "doc_01_remote_work_policy.txt",
+        "doc_12_continuous_learning_stipend.txt",
+        "doc_05_api_rate_limiting_standards.txt",
+        "doc_07_rag_system_architecture.txt",
+        "doc_02_leave_and_pto_policy.txt"
+      ],
+      "top_retrieved_sources": [
+        "doc_01_remote_work_policy.txt",
+        "doc_12_continuous_learning_stipend.txt",
+        "doc_05_api_rate_limiting_standards.txt"
+      ],
+      "top_rerank_scores": [
+        1.81,
+        1.086,
+        -3.548
+      ],
+      "cited_sources": [],
+      "expected_keywords": [],
+      "answer": "I don't have enough evidence in the provided documents to answer that reliably.",
+      "abstained": true,
+      "expected_abstention": true,
+      "retrieval_correct": true,
+      "answer_correct": true,
+      "abstention_correct": true,
+      "rewritten_query": "What is DotKonnekt's employee stock option policy?",
+      "sub_queries": [],
+      "corrective_attempts": 1,
+      "corrective_queries": [
+        "What is DotKonnekt's employee stock option policy?"
+      ],
+      "context_grade": {
+        "sufficient": false,
+        "reason": "Retrieved evidence is not confidently sufficient. Top reranker score: 1.81, margin over second result: 0.72."
+      }
+    }
+  ]
+}
